@@ -302,7 +302,7 @@ class Auth_service
         }
 
         $this->CI->Alumni_model->update_password(
-            $alumni->id,
+            $alumni->id,    
             password_hash($password, PASSWORD_BCRYPT, array('cost' => 12))
         );
 
