@@ -1,12 +1,5 @@
 -- Alumni Influencers Platform Database Schema
--- Database: alumni_platform
 -- Normalized to 3NF
-
-CREATE DATABASE IF NOT EXISTS alumni_platform
-    CHARACTER SET utf8mb4
-    COLLATE utf8mb4_general_ci;
-
-USE alumni_platform;
 
 -- Shared user table for authentication and common identity fields.
 CREATE TABLE IF NOT EXISTS users (
@@ -135,7 +128,7 @@ CREATE TABLE IF NOT EXISTS alumni_outcomes (
     programme_id INT UNSIGNED NOT NULL,
     industry_sector_id INT UNSIGNED NOT NULL,
     graduation_date DATE NOT NULL,
-    current_role VARCHAR(255),
+    `current_role` VARCHAR(255),
     current_company VARCHAR(255),
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
     updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
